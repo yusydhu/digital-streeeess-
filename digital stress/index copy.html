@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Discover Egypt - Adventure beyond wifi</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+
+<section class="header">
+  <nav>
+    <a href="index.html"><img src="download-1-Photoroom.png " width="50px" height="120px"></a>
+    <div class="nav-links" id="navlinks">
+     <i class="fa fa-times" onclick="hideMenu()"></i>
+        <ul>
+            <li><a href="contact us .html">Contact us</a></li>
+            <li><a href="index.html">Home page</a></li>
+        </ul>
+    </div>
+    <i class="fa fa-bars" onclick="showMenu()"></i>  
+  </nav>   
+</section>
+
+<header> 
+    <img src="pl.jpg" alt="Panoramic view of Egyptian desert with pyramids in the distance during golden hour" />
+    <div class="container">
+      <h1>Unplug in Egypt – Adventure Beyond the Wi-Fi
+
+        </h1>
+          <p> Step away from screens and dive into your passions on a 6-day journey through Egypt, filled with hiking, photography, and unforgettable natural beauty.   </p>
+          <a href="#subscribe" class="cta-button">Reserve Your Spot</a>
+    </div>
+</header>
+
+<section class="trip-highlights">
+    <div class="container">
+      <h2 class="section-title">Your 6-Day Journey</h2>
+      <div class="days-container">
+
+        <!-- Day 1 -->
+        <div class="day-card">
+          <div class="day-image">
+            <img src="picnic.jpg" alt="Outdoor picnic" />
+          </div>
+          <div class="day-content">
+            <div class="day-number">Day 1</div>
+            <h3 class="day-title">Outdoor picnic</h3>
+            <p>You can go for a natural trip or have an outdoor picnic for about 2 to 3 hours , perferably in the morning or afternoon.</p>
+          </div>
+        </div>
+
+        <!-- Day 2 -->
+        <div class="day-card">
+          <div class="day-image">
+            <img src="craft.jpg" alt="Drawing , knitting ,or crafting " />
+          </div>
+          <div class="day-content">
+            <div class="day-number">Day 2</div>
+            <h3 class="day-title">Drawing , knitting ,or crafting</h3>
+            <p>It is a good day for practicing a hobby like drawing , knitting , or crafting for about an hour , which can be done with family or friends .</p>
+          </div>
+        </div>
+
+        <!-- Day 3 -->
+        <div class="day-card">
+          <div class="day-image">
+            <img src="book.jpg" alt="Relaxing day " />
+          </div>
+          <div class="day-content">
+            <div class="day-number">Day 3</div>
+            <h3 class="day-title">Relaxing day </h3>
+            <p>It is a relaxing day for reading a book or magazine for 30 or 60 minutes , either before sleep or in the afternoon.</p>
+          </div>
+        </div>
+
+        <!-- Day 4 -->
+        <div class="day-card">
+          <div class="day-image">
+            <img src="physical.jpg" alt="Physical Exercises" />
+          </div>
+          <div class="day-content">
+            <div class="day-number">Day 4</div>
+            <h3 class="day-title">Physical Exercises</h3>
+            <p>You can do some Physical Exercises like walking , cycling , or yoga for 30 to 60 minutes , ideally outside .</p>
+          </div>
+        </div>
+
+        <!-- Day 5 -->
+        <div class="day-card">
+          <div class="day-image">
+            <img src="Meditation.jpg" alt="Meditation" />
+          </div>
+          <div class="day-content">
+            <div class="day-number">Day 5</div>
+            <h3 class="day-title">Meditation</h3>
+            <p>It is a perfect day for Meditation or deep breathing Exercises for 10 to 15 minutes , either in the afternoon or before bed.</p>
+          </div>
+        </div>
+
+        <!-- Day 6 -->
+        <div class="day-card">
+          <div class="day-image">
+            <img src="games.jpg" alt="playing games on a trip " />
+          </div>
+          <div class="day-content">
+            <div class="day-number">Day 6</div>
+            <h3 class="day-title">A Family Trip</h3>
+            <p> It is a fun day to spend time with family or friends playing games on a trip about 2 to 3 hours .</p>
+          </div> 
+        </div>
+
+      </div>
+    </div>
+</section>
+
+
+
+<section id="subscribe" class="subscription-section">
+    <div class="container">
+      <h2 class="section-title">Join Our Next Adventure</h2>
+      <form id="tripForm">
+        <div class="form-group">
+          <label for="participants">Participants</label>
+          <select id="participants" required>
+            <option value="">Select</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="date">Departure Month</label>
+          <select id="date" required>
+            <option value="">Select</option>
+            <option value="january">January</option>
+            <option value="february">February</option>
+            <option value="march">March</option>
+            <option value="april">April</option>
+            <option value="october">October</option>
+            <option value="november">November</option>
+            <option value="december">December</option>
+          </select>
+        </div>
+        <div class="form-group1">
+          <input type="checkbox" id="agree" required />
+          <label for="agree">
+            I agree to the <a href="#">terms and conditions</a> and understand payment is required to confirm my reservation.
+          </label>
+        </div>
+        <button type="submit" class="cta-button">Apply Now</button>
+      </form>
+    </div>
+</section>
+
+<script src="script copy.js"></script>
+</body>
+</html>

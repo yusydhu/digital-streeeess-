@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register & Login</title>
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+
+<div class="container">
+  <h2 id="form-title">Register</h2>
+
+  <form id="user-form">
+    <div id="register-fields">
+      <input type="text" id="name" placeholder="Full Name" />
+      <input type="email" id="gmail" placeholder="Gmail" />
+      <input type="number" id="age" placeholder="Age" />
+      <select id="gender">
+        <option value="">Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+      </select>
+    </div>
+
+    <div id="login-fields" style="display:none;">
+      <input type="email" id="login-gmail" placeholder="Gmail" />
+    </div>
+
+    <input type="password" id="password" placeholder="Password" />
+    <button type="submit" id="submit-btn">Register</button>
+  </form>
+
+  <p id="message"></p>
+
+  <p id="toggle-link">
+    Already have an account? <a href="#" id="toggle-form">Login here</a>
+  </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

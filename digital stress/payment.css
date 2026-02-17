@@ -1,0 +1,148 @@
+/* Reset and base */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fafafb;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* Container for form */
+.container {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgb(0 0 0 / 0.1);
+  width: 100%;
+  max-width: 700px;
+  padding: 30px 40px;
+}
+
+/* Form headings */
+h2.section-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+/* Layout */
+form {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  color: #2c2c2c;
+}
+.billing, .payment {
+  flex: 1 1 300px;
+}
+
+/* Labels and inputs */
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  font-size: 0.925rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 1.5px solid #ddd;
+  border-radius: 6px;
+  transition: border-color 0.25s ease;
+  font-family: inherit;
+}
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="number"]:focus {
+  outline: none;
+  border-color: #7266f0;
+  box-shadow: 0 0 6px rgba(114, 102, 240, 0.5);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.small-inputs {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.small-inputs > .form-group {
+  flex: 1 1 30%;
+  min-width: 90px;
+}
+
+/* Cards */
+.cards-accepted {
+  display: flex;
+  gap: 12px;
+  margin: 5px 0 25px;
+  align-items: center;
+}
+.cards-accepted img {
+  display: block;
+  width: 60px;
+  max-height: 36px;
+  object-fit: contain;
+  border-radius: 4px;
+  box-shadow: 0 0 6px rgb(0 0 0 / 0.1);
+  background-color: #fff;
+  transition: transform 0.3s ease;
+  cursor: default;
+}
+.cards-accepted img:hover,
+.cards-accepted img:focus {
+  transform: scale(1.08);
+  box-shadow: 0 0 10px rgba(110, 70, 220, 0.6);
+  outline: none;
+}
+
+/* Button */
+button.submit-btn {
+  margin-top: 25px;
+  width: 100%;
+  padding: 12px 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: white;
+  background-color: #7266f0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+button.submit-btn:hover,
+button.submit-btn:focus {
+  background-color: #574ed4;
+  outline: none;
+}
+
+/* Responsive */
+@media(max-width: 600px) {
+  form {
+    flex-direction: column;
+  }
+  .billing, .payment {
+    flex: 1 1 100%;
+  }
+  .small-inputs {
+    flex-direction: column;
+  }
+  .small-inputs > .form-group {
+    flex: 1 1 100%;
+  }
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout Form</title>
+  <link rel="stylesheet" href="payment.css" />
+</head>
+<body>
+  <main class="container" role="main">
+    <form id="checkoutForm" novalidate>
+      <section class="billing" aria-labelledby="billing-label">
+        <h2 id="billing-label" class="section-title">Billing Address</h2>
+        <div class="form-group">
+          <label for="fullName">Full Name :</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Jacob Aiden" autocomplete="name" required aria-required="true" />
+        </div>
+        <div class="form-group">
+          <label for="email">Email :</label>
+          <input type="email" id="email" name="email" placeholder="example@example.com" autocomplete="email" required aria-required="true" />
+        </div>
+        <div class="form-group">
+          <label for="address">Address :</label>
+          <input type="text" id="address" name="address" placeholder="Room - Street - Locality" autocomplete="street-address" required aria-required="true" />
+        </div>
+        <div class="form-group">
+          <label for="city">City :</label>
+          <input type="text" id="city" name="city" placeholder="Berlin" autocomplete="address-level2" required aria-required="true" />
+        </div>
+        <div class="small-inputs" style="margin-bottom: 0;">
+          <div class="form-group">
+            <label for="state">State :</label>
+            <input type="text" id="state" name="state" placeholder="Germany" autocomplete="address-level1" required aria-required="true" />
+          </div>
+          <div class="form-group">
+            <label for="zip">Zip Code :</label>
+            <input type="text" id="zip" name="zip" placeholder="123 456" pattern="[0-9\s\-]{3,10}" inputmode="numeric" autocomplete="postal-code" required aria-required="true" />
+          </div>
+        </div>
+      </section>
+
+      <section class="payment" aria-labelledby="payment-label">
+        <h2 id="payment-label" class="section-title">Payment</h2>
+        <div class="form-group">
+          <label>Cards Accepted :</label>
+          <div class="cards-accepted" aria-label="Supported payment cards">
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7bd2b584-189d-4e2e-99fd-4f74f6d48523.png" alt="PayPal logo" onerror="this.style.display='none'" />
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9399a189-34e3-4109-bcdd-2af41de5bb23.png" alt="MasterCard logo" onerror="this.style.display='none'" />
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b3ccb435-aeab-490d-832c-c8a62c1e55b5.png" alt="Visa logo" onerror="this.style.display='none'" />
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7c866260-3447-49de-b9cb-9284323dc95a.png" alt="Discover logo" onerror="this.style.display='none'" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="nameOnCard">Name On Card :</label>
+          <input type="text" id="nameOnCard" name="nameOnCard" placeholder="Mr. Jacob Aiden" autocomplete="cc-name" required aria-required="true" />
+        </div>
+        <div class="form-group">
+          <label for="cardNumber">Credit Card Number :</label>
+          <input type="text" id="cardNumber" name="cardNumber" placeholder="1111 2222 3333 4444" inputmode="numeric" pattern="(?:\d{4} ){3}\d{4}|\d{16}" maxlength="19" autocomplete="cc-number" required aria-required="true" />
+        </div>
+        <div class="small-inputs">
+          <div class="form-group">
+            <label for="expMonth">Exp. Month :</label>
+            <input type="text" id="expMonth" name="expMonth" placeholder="August" autocomplete="cc-exp-month" required aria-required="true" />
+          </div>
+          <div class="form-group">
+            <label for="expYear">Exp. Year :</label>
+            <input type="number" id="expYear" name="expYear" placeholder="2025" min="2023" max="2050" autocomplete="cc-exp-year" required aria-required="true" />
+          </div>
+          <div class="form-group" style="flex: 1 1 25%;">
+            <label for="cvv">CVV :</label>
+            <input type="text" id="cvv" name="cvv" placeholder="123" inputmode="numeric" pattern="\d{3,4}" maxlength="4" autocomplete="cc-csc" required aria-required="true" />
+          </div>
+        </div>
+      </section>
+
+      <button type="submit" class="submit-btn" aria-label="Submit payment and billing information">
+        Submit
+      </button>
+    </form>
+  </main>
+
+  <script src="Payment.js"></script>
+</body>
+</html>
